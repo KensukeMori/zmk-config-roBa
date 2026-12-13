@@ -2,8 +2,8 @@ manifest:
   remotes:
     - name: 4mplelab
       url-base: https://github.com/4mplelab
-    - name: kumamuk-git
-      url-base: https://github.com/kumamuk-git
+    - name: gurmu222
+      url-base: https://github.com/gurmu222
   projects:
     - name: zmk
       remote: 4mplelab
@@ -13,7 +13,8 @@ manifest:
       remote: 4mplelab
       revision: b2d46c4fa4b34b39421c8335c52ce41853b64a11
     - name: zmk-pmw3610-driver
-      remote: kumamuk-git
-      revision: main
+      # Separate binding from Zephyr 4.1's built-in pixart,pmw3610.
+      remote: gurmu222
+      revision: 306e6c114317efa9500e20f10f96f5c2b8209c85
   self:
     path: config
