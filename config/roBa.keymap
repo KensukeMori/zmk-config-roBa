@@ -9,7 +9,7 @@
 };
 
 &trackball {
-    automouse-layer = <5>;
+    automouse-layer = <0>; // roBa_R.overlay handles auto mouse via zip_temp_layer.
     scroll-layers = <6>;
 
     // arrows {
