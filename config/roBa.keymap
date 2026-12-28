@@ -145,11 +145,32 @@
         };
 
         layer_7 {
+            // Hold Minus and tap W for Windows, I for iPadOS, or J for Jump Desktop.
+            bindings = <
+&trans  &to 0   &trans  &trans  &trans                      &trans  &trans  &to 8   &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &to 9   &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+            >;
+        };
+
+        IPAD {
+            // Cycle iPadOS input sources with Control + Space.
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&trans  &trans  &trans  &lt 4 LC(SPACE)  &trans  &lt 3 LC(SPACE)  &trans  &trans           &trans
+            >;
+        };
+
+        JUMP {
+            // Both taps toggle Microsoft IME (US layout). Keep the mode on tap.
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &lt 4 LA(GRAVE)  &trans  &lt 3 LA(GRAVE)  &trans  &trans           &trans
             >;
         };
     };
